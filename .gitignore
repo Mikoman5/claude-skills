@@ -1,0 +1,16 @@
+# Output from running the skills
+audit/
+growth/
+*.built.html
+*.mp4
+*.webm
+
+# Local tooling
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+adc.json
+credentials*.json

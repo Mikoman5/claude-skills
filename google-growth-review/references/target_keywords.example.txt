@@ -1,0 +1,16 @@
+# Money searches the site should own. Organic position is tracked every run.
+# Copy to growth/target_keywords.txt and replace the placeholders. One per line; a new line starts
+# being tracked next run. Lines starting with # are ignored.
+#
+# Core service × main city
+<service> <city>
+<service> near me
+<service> <city> price
+# Each high-value service
+<deep / emergency / move-out service> <city>
+# Each served area worth a page
+<service> <served suburb>
+# Other languages, written the way people search them
+<service in second language> <city>
+# Brand
+<business name>
