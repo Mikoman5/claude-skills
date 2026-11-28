@@ -1,6 +1,6 @@
 # Claude skills
 
-Skills for [Claude](https://claude.ai) and [Claude Code](https://claude.com/claude-code). Six
+Skills for [Claude](https://claude.ai) and [Claude Code](https://claude.com/claude-code). Nine
 help with everyday life, for anyone; two come from building and marketing a real SaaS product and
 the small-business websites around it, and are in regular use on live sites.
 
@@ -14,6 +14,10 @@ the small-business websites around it, and are in regular use on live sites.
 | [`conversation-practice`](conversation-practice/) | Rehearse a hard conversation before you have it: asking for a raise, a landlord, family, saying no to a client. Claude plays the other person realistically (works well in voice mode), then tells you what worked and gives you three lines to remember. |
 | [`meal-planner`](meal-planner/) | Send a photo of your fridge and get a week of meals for your household, budget and weeknight time, using up what you have first, plus one grocery list sorted by store aisle. |
 | [`purchase-advisor`](purchase-advisor/) | For a car, appliance, mattress, TV, laptop or phone plan: the real cost per year, the fake-review and extended-warranty traps, your consumer rights, and a shortlist of three. |
+
+| [`job-search`](job-search/) | Tailors your CV and cover letter to a job posting (never inventing experience), preps you for the interview with likely questions and your own stories, runs a mock interview, and writes the follow-ups. Also flags job scams. |
+| [`homework-helper`](homework-helper/) | For parents: photograph the homework and learn how the school teaches it now, in plain words, with questions and hints to guide your child without giving the answer. Knows the common methods in the US, UK and Quebec. |
+| [`moving-helper`](moving-helper/) | A checklist timed back from your moving day, everyone who needs your new address, mover red flags, and lease rules, including Quebec's July 1 and the 2024 lease changes. |
 
 All of them answer in your language (English or French, and others), never log into your
 accounts, and never send or pay anything for you. They are not legal, financial or medical advice, and
