@@ -1,6 +1,6 @@
 # Claude skills
 
-Skills for [Claude](https://claude.ai) and [Claude Code](https://claude.com/claude-code). Three
+Skills for [Claude](https://claude.ai) and [Claude Code](https://claude.com/claude-code). Six
 help with everyday life, for anyone; two come from building and marketing a real SaaS product and
 the small-business websites around it, and are in regular use on live sites.
 
@@ -11,9 +11,12 @@ the small-business websites around it, and are in regular use on live sites.
 | [`scam-check`](scam-check/) | Paste or screenshot a text, email, call, ad, listing or job offer and ask "is this a scam?". You get a calm verdict, the warning signs it found, what to do now, and where to report it. If you already clicked or paid, it goes straight to limiting the damage. |
 | [`paperwork-helper`](paperwork-helper/) | Explains an official letter in plain words (what it is, **the deadline**, how serious it is, your options), then writes the letter to push back: a billing dispute, an insurance appeal, a fine, a complaint, flight compensation, or a formal demand letter. It also knows who to go to next if the company says no. |
 | [`subscription-checker`](subscription-checker/) | Finds every subscription and repeat charge in a bank or card statement, spots price increases and double charges, adds up the yearly cost, then gives the messages and call scripts to cancel or negotiate. A small script reads CSV exports from almost any bank. |
+| [`conversation-practice`](conversation-practice/) | Rehearse a hard conversation before you have it: asking for a raise, a landlord, family, saying no to a client. Claude plays the other person realistically (works well in voice mode), then tells you what worked and gives you three lines to remember. |
+| [`meal-planner`](meal-planner/) | Send a photo of your fridge and get a week of meals for your household, budget and weeknight time, using up what you have first, plus one grocery list sorted by store aisle. |
+| [`purchase-advisor`](purchase-advisor/) | For a car, appliance, mattress, TV, laptop or phone plan: the real cost per year, the fake-review and extended-warranty traps, your consumer rights, and a shortlist of three. |
 
-All three answer in your language (English or French, and others), never log into your
-accounts, and never send or pay anything for you. They are not legal or financial advice, and
+All of them answer in your language (English or French, and others), never log into your
+accounts, and never send or pay anything for you. They are not legal, financial or medical advice, and
 they say when you need a real person.
 
 **Use them in the Claude app:** zip the skill's folder so the folder itself is inside the zip
