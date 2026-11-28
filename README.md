@@ -1,8 +1,30 @@
-# Claude Code skills
+# Claude skills
 
-Two [Claude Code](https://claude.com/claude-code) skills from building and marketing a real SaaS
-product and the small-business websites around it. Both have been used week after week on live
-sites. Each one is a folder you drop into `~/.claude/skills/` (every project) or a project's
+Skills for [Claude](https://claude.ai) and [Claude Code](https://claude.com/claude-code). Three
+help with everyday life, for anyone; two come from building and marketing a real SaaS product and
+the small-business websites around it, and are in regular use on live sites.
+
+## For everyday life
+
+| Skill | What it does |
+|---|---|
+| [`scam-check`](scam-check/) | Paste or screenshot a text, email, call, ad, listing or job offer and ask "is this a scam?". You get a calm verdict, the warning signs it found, what to do now, and where to report it. If you already clicked or paid, it goes straight to limiting the damage. |
+| [`paperwork-helper`](paperwork-helper/) | Explains an official letter in plain words (what it is, **the deadline**, how serious it is, your options), then writes the letter to push back: a billing dispute, an insurance appeal, a fine, a complaint, flight compensation, or a formal demand letter. It also knows who to go to next if the company says no. |
+| [`subscription-checker`](subscription-checker/) | Finds every subscription and repeat charge in a bank or card statement, spots price increases and double charges, adds up the yearly cost, then gives the messages and call scripts to cancel or negotiate. A small script reads CSV exports from almost any bank. |
+
+All three answer in your language (English or French, and others), never log into your
+accounts, and never send or pay anything for you. They are not legal or financial advice, and
+they say when you need a real person.
+
+**Use them in the Claude app:** zip the skill's folder so the folder itself is inside the zip
+(`scam-check.zip` → `scam-check/SKILL.md`), then go to Customize → Skills → **+** → Create skill →
+Upload a skill. Code execution must be on (Settings → Capabilities). Menus move, so if these
+names have changed, search Claude's help centre for "use skills". In Claude Code, put the folder
+in `~/.claude/skills/`.
+
+## For building and marketing websites
+
+Each one is a folder you drop into `~/.claude/skills/` (every project) or a project's
 `.claude/skills/` (that project only).
 
 | Skill | What it does |
@@ -61,9 +83,19 @@ Required:
 It writes to `growth/` in your project: your profile, decisions and run history. **That folder
 holds account ids and real business numbers, so keep it out of any public repo.**
 
+## subscription-checker script
+
+```bash
+python subscription-checker/scripts/find_recurring.py statement.csv [more.csv ...] [--json]
+```
+
+Python 3.9+, standard library only. It works out the columns itself: with or without a header
+row, one signed amount or separate debit and credit columns, `12.99` or `12,99`, day/month or
+month/day dates, comma or semicolon separated.
+
 ## Safety
 
-Both skills are read-only by default. They never deploy, publish, spend, change an ad account or
+The two website skills are read-only by default. They never deploy, publish, spend, change an ad account or
 submit a form on a live site without an explicit yes. Neither invents reviews, numbers or customers.
 
 ## License
