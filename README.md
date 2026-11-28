@@ -1,110 +1,111 @@
-# Claude skills
+# Everyday Claude skills
 
-Skills for [Claude](https://claude.ai) and [Claude Code](https://claude.com/claude-code). Nine
-help with everyday life, for anyone; two come from building and marketing a real SaaS product and
-the small-business websites around it, and are in regular use on live sites.
+**Free skills that turn Claude into the friend who reads the fine print.** They spot scams, explain
+official letters, find forgotten subscriptions, and stop you overpaying for warranties. They work in
+the Claude app on your phone, in English and French.
 
-## For everyday life
+<p align="center">
+  <img src="assets/scam-check.gif" width="266" alt="scam-check: a fake parcel-fee text gets the verdict Scam, the warning signs, and what to do now">
+  <img src="assets/subscription-checker.gif" width="266" alt="subscription-checker: a bank statement becomes a list of 8 repeat charges, $1,335 a year, with a price increase and a double charge flagged">
+  <img src="assets/purchase-advisor.gif" width="266" alt="purchase-advisor: a $189 extended warranty on a dishwasher gets 'skip it', because Quebec law already gives 5 years">
+</p>
+<p align="center"><sub>Condensed from real answers. The scam text, its link and phone number are made up; the statement is a sample.</sub></p>
+
+## Get one in two minutes
+
+1. **Download** the skill's zip from the table below.
+2. In Claude (on the web or the desktop app), go to **Customize → Skills → + → Create skill →
+   Upload a skill**, and choose the zip. Code execution must be on (Settings → Capabilities).
+3. **Ask normally**, on any device signed in to that account. The skill joins in by itself.
+
+Menus move. If these names have changed, search Claude's help centre for "use skills".
+
+## The skills
+
+| Skill | Try saying | What you get | |
+|---|---|---|---|
+| [**scam-check**](scam-check/SKILL.md) | "Is this a scam?" + a screenshot | A calm verdict, the warning signs it found, what to do now, where to report it. Already clicked or paid? It goes straight to limiting the damage. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/scam-check.zip) |
+| [**paperwork-helper**](paperwork-helper/SKILL.md) | "What does this letter mean?" | Plain words, **the deadline first**, your options, then the letter to push back: billing disputes, insurance appeals, fines, flight compensation, demand letters. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/paperwork-helper.zip) |
+| [**subscription-checker**](subscription-checker/SKILL.md) | "What am I paying for every month?" + a bank export | Every repeat charge, price increases, double charges, the yearly total, and the words to cancel or negotiate. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/subscription-checker.zip) |
+| [**purchase-advisor**](purchase-advisor/SKILL.md) | "Which dishwasher should I buy?" | The real cost per year, fake-review and warranty traps, your consumer rights, and a shortlist of three. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/purchase-advisor.zip) |
+| [**conversation-practice**](conversation-practice/SKILL.md) | "Help me practise asking for a raise" | Claude plays your boss, landlord or family, then coaches you and gives you three lines to remember. Great in voice mode. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/conversation-practice.zip) |
+| [**meal-planner**](meal-planner/SKILL.md) | A photo of your fridge + "plan our dinners" | A week of meals that uses up what you have, and one grocery list by store aisle. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/meal-planner.zip) |
+| [**job-search**](job-search/SKILL.md) | "Tailor my CV for this job" | A CV and cover letter matched to the posting (never inventing experience), interview prep, a mock interview, follow-ups. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/job-search.zip) |
+| [**homework-helper**](homework-helper/SKILL.md) | A photo of the homework + "how do I help?" | How the school teaches it now, in plain words, and hints that guide your child without giving the answer. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/homework-helper.zip) |
+| [**moving-helper**](moving-helper/SKILL.md) | "We're moving July 1, what do we do?" | A dated checklist, everyone who needs your new address, mover red flags, and lease rules. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/moving-helper.zip) |
+
+Every skill answers in your language, never logs into your accounts, and never sends or pays
+anything for you. They are not legal, financial or medical advice, and they say when you need a
+real person.
+
+## Why these nine
+
+Most AI use is now personal, not work: an OpenAI and Harvard study of 1.5 million ChatGPT
+conversations found over 70% are non-work, mostly practical guidance and writing. Surveys of what
+people want to hand to an AI keep naming the same recurring hassles: bills and renewals, returns,
+travel, meals. These skills take the most common of those and make Claude handle them the way a
+careful, well-informed friend would.
+
+Sources: [OpenAI: How people are using ChatGPT](https://openai.com/index/how-people-are-using-chatgpt/) ·
+[NBER working paper 34255](https://www.nber.org/papers/w34255) ·
+[Accenture Consumer Pulse 2026](https://www.accenture.com/en/insights/consulting/talk-my-ai-agent) ·
+[Adobe: agentic AI acceptance curve](https://business.adobe.com/blog/agentic-ai-acceptance-curve)
+
+## How they're built
+
+A skill is a set of instructions Claude follows. Most prompts you find online are a paragraph long;
+these are built and tested like small products.
+
+- **An answer shape for every job.** The scam check always gives a verdict, the warning signs it
+  actually saw, and what to do now. The letter helper always puts the deadline first. People read
+  these on a phone, often stressed.
+- **Facts checked against official sources, with dates.** Canada's flight delay compensation, the
+  US airline refund rule, the UK's new Report Fraud service, Quebec's 2026 legal warranty
+  durations and its 2024 lease changes. Each one carries a "last checked" date and points to the
+  official page, because these rules change.
+- **Tested by a second AI reading them cold.** For each skill, a separate agent that hasn't seen
+  the design is given the instructions and a real request, answers it, then lists everything that
+  was unclear or wrong. That caught real problems: a moving checklist that missed that Quebec leases
+  renew automatically, a roleplay whose stage directions would have been read aloud in voice mode,
+  a shopping table that assumed web search.
+- **Lines they don't cross.** No invented facts, numbers or experience. No logging in, paying or
+  sending. Clear hand-offs to a real person for court papers, eviction, medical diets or anyone in
+  danger.
+- **Code where it helps.** The subscription checker includes a small script that reads CSV exports
+  from almost any bank (with or without headers, debit/credit columns, `12,99` or `12.99`,
+  day/month or month/day dates). It's tested on three bank formats.
+
+Found an outdated rule or a wrong number? [Open an issue](https://github.com/Mikoman5/claude-skills/issues).
+
+## For builders
+
+Two more skills, from building and marketing a real SaaS product and the small-business websites
+around it. They're for [Claude Code](https://claude.com/claude-code): drop the folder into
+`~/.claude/skills/`.
 
 | Skill | What it does |
 |---|---|
-| [`scam-check`](scam-check/) | Paste or screenshot a text, email, call, ad, listing or job offer and ask "is this a scam?". You get a calm verdict, the warning signs it found, what to do now, and where to report it. If you already clicked or paid, it goes straight to limiting the damage. |
-| [`paperwork-helper`](paperwork-helper/) | Explains an official letter in plain words (what it is, **the deadline**, how serious it is, your options), then writes the letter to push back: a billing dispute, an insurance appeal, a fine, a complaint, flight compensation, or a formal demand letter. It also knows who to go to next if the company says no. |
-| [`subscription-checker`](subscription-checker/) | Finds every subscription and repeat charge in a bank or card statement, spots price increases and double charges, adds up the yearly cost, then gives the messages and call scripts to cancel or negotiate. A small script reads CSV exports from almost any bank. |
-| [`conversation-practice`](conversation-practice/) | Rehearse a hard conversation before you have it: asking for a raise, a landlord, family, saying no to a client. Claude plays the other person realistically (works well in voice mode), then tells you what worked and gives you three lines to remember. |
-| [`meal-planner`](meal-planner/) | Send a photo of your fridge and get a week of meals for your household, budget and weeknight time, using up what you have first, plus one grocery list sorted by store aisle. |
-| [`purchase-advisor`](purchase-advisor/) | For a car, appliance, mattress, TV, laptop or phone plan: the real cost per year, the fake-review and extended-warranty traps, your consumer rights, and a shortlist of three. |
-
-| [`job-search`](job-search/) | Tailors your CV and cover letter to a job posting (never inventing experience), preps you for the interview with likely questions and your own stories, runs a mock interview, and writes the follow-ups. Also flags job scams. |
-| [`homework-helper`](homework-helper/) | For parents: photograph the homework and learn how the school teaches it now, in plain words, with questions and hints to guide your child without giving the answer. Knows the common methods in the US, UK and Quebec. |
-| [`moving-helper`](moving-helper/) | A checklist timed back from your moving day, everyone who needs your new address, mover red flags, and lease rules, including Quebec's July 1 and the 2024 lease changes. |
-
-All of them answer in your language (English or French, and others), never log into your
-accounts, and never send or pay anything for you. They are not legal, financial or medical advice, and
-they say when you need a real person.
-
-**Use them in the Claude app:** zip the skill's folder so the folder itself is inside the zip
-(`scam-check.zip` → `scam-check/SKILL.md`), then go to Customize → Skills → **+** → Create skill →
-Upload a skill. Code execution must be on (Settings → Capabilities). Menus move, so if these
-names have changed, search Claude's help centre for "use skills". In Claude Code, put the folder
-in `~/.claude/skills/`.
-
-## For building and marketing websites
-
-Each one is a folder you drop into `~/.claude/skills/` (every project) or a project's
-`.claude/skills/` (that project only).
-
-| Skill | What it does |
-|---|---|
-| [`web-studio`](web-studio/) | A creative director and front-end engineer in one. Designs, builds, animates and repairs websites, makes the images and video that go with them, and audits any site for broken parts with a read-only crawler. Built around a screenshot review loop, so it looks at the result instead of trusting the code. |
-| [`google-growth-review`](google-growth-review/) | A recurring Google Ads + GA4 + Search Console + local SEO review for a local service business. It saves each run, diffs it against the last one, checks whether last run's advice was done and whether it worked, and writes a short, ranked plan. Read-only. |
-
-## web-studio
-
-Ask for things like *"audit example.com"*, *"this landing page looks generic, make it better"*,
-*"add motion to the hero"* or *"make a 15-second vertical promo of the pricing card"*.
-
-- **`SKILL.md`**: picks the job (audit, design and build, media), then runs the review loop:
-  render at phone and desktop sizes, critique the screenshots, fix the worst thing, repeat.
-- **`references/craft.md`**: the design standard. What makes a page look AI-made, layout, type,
-  colour, motion timings, performance targets, accessibility and SEO.
-- **`references/tools.md`**: which tool for which job, and spending rules for paid AI generation.
-- **`references/video.md`**: six rules for product videos that don't look like a slideshow.
-- **`scripts/site_audit.cjs`**: a read-only crawler. Checks phone and desktop for JS errors, failed
-  requests, broken images and links, sideways scroll, small tap targets, and missing titles,
-  descriptions, H1s, `lang` and alt text. Blocks analytics and ad tags so it never skews your numbers.
-- **`scripts/render.cjs`**: renders an animated HTML page to an exact-frame MP4, so motion
-  graphics with real text and UI cost nothing.
+| [**web-studio**](web-studio/SKILL.md) | A creative director and front-end engineer in one. Designs, builds, animates and repairs websites, and audits any site with a read-only crawler (`scripts/site_audit.cjs`). Built around a screenshot review loop: it looks at the result instead of trusting the code. Includes `scripts/render.cjs`, which renders animated HTML to an exact-frame MP4; it made the GIFs above. |
+| [**google-growth-review**](google-growth-review/SKILL.md) | A recurring Google Ads + GA4 + Search Console + local SEO review for a local service business. It saves each run, diffs it against the last one, grades whether last run's advice was done and whether it worked, and writes a short, ranked plan. Read-only. Uses Google's official [Ads](https://github.com/googleads/google-ads-mcp) and [Analytics](https://github.com/googleanalytics/google-analytics-mcp) MCP servers. |
 
 ```bash
+# web-studio
 npm i playwright && npx playwright install chromium
 node web-studio/scripts/site_audit.cjs https://example.com --max-pages 20 --out ./audit
-node web-studio/scripts/render.cjs card.html out.mp4 10        # needs ffmpeg on PATH
-```
+node web-studio/scripts/render.cjs card.html out.mp4 10          # needs ffmpeg
 
-Required: Node 18+, Playwright, ffmpeg (for video). Optional, used only if connected: Canva MCP,
-the Higgsfield CLI, and Google's GA4 and Ads MCP servers for evidence.
-
-## google-growth-review
-
-Ask *"are the Google ads working?"*, *"Google review"* or *"why no leads from Google?"*.
-
-- **`SKILL.md`**: load last run → pull data → snapshot → compare → grade last run's
-  recommendations (done / verified / no effect) → diagnose → report.
-- **`references/playbook.md`**: how an expert reads a small local account. The three shelves of a
-  local search (ads, map pack, organic), the diagnosis order, the conversion setup, negative keyword
-  classes, when Smart Bidding is premature, local SEO, and sample-size rules that stop it calling
-  noise a trend.
-- **`references/queries.md`**: the same GAQL, GA4 and Search Console pulls every run, so runs compare.
-- **`references/profile_template.md`**: the one file you fill in about the business (service area,
-  account ids, lead channels). The first run helps you fill it in.
-- **`scripts/compare.py`**: diffs two snapshots into a markdown table. Standard library only.
-- **`scripts/gsc.py`**: a read-only Search Console pull, including tracked keyword positions.
-
-Required:
-- Google's official MCP servers: [google-ads-mcp](https://github.com/googleads/google-ads-mcp) and
-  [google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp).
-- For Search Console: Python 3.9+, `pip install google-auth requests`, and Application Default
-  Credentials with the `webmasters.readonly` scope.
-
-It writes to `growth/` in your project: your profile, decisions and run history. **That folder
-holds account ids and real business numbers, so keep it out of any public repo.**
-
-## subscription-checker script
-
-```bash
+# subscription-checker (Python 3.9+, standard library only)
 python subscription-checker/scripts/find_recurring.py statement.csv [more.csv ...] [--json]
+
+# google-growth-review: Search Console pull (pip install google-auth requests)
+python google-growth-review/scripts/gsc.py --site "sc-domain:example.com" --targets growth/target_keywords.txt
 ```
 
-Python 3.9+, standard library only. It works out the columns itself: with or without a header
-row, one signed amount or separate debit and credit columns, `12.99` or `12,99`, day/month or
-month/day dates, comma or semicolon separated.
+`google-growth-review` writes your account ids and business numbers to `growth/` in your project.
+Keep that folder out of any public repo.
 
-## Safety
-
-The two website skills are read-only by default. They never deploy, publish, spend, change an ad account or
-submit a form on a live site without an explicit yes. Neither invents reviews, numbers or customers.
+After changing an everyday skill, rebuild its download with `pwsh tools/build-downloads.ps1`.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). Made by [@Mikoman5](https://github.com/Mikoman5).
