@@ -33,12 +33,13 @@ Menus move. If these names have changed, search Claude's help centre for "use sk
 | [**job-search**](job-search/SKILL.md) | "Tailor my CV for this job" | A CV and cover letter matched to the posting (never inventing experience), interview prep, a mock interview, follow-ups. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/job-search.zip) |
 | [**homework-helper**](homework-helper/SKILL.md) | A photo of the homework + "how do I help?" | How the school teaches it now, in plain words, and hints that guide your child without giving the answer. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/homework-helper.zip) |
 | [**moving-helper**](moving-helper/SKILL.md) | "We're moving July 1, what do we do?" | A dated checklist, everyone who needs your new address, mover red flags, and lease rules. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/moving-helper.zip) |
+| [**aquarium-helper**](aquarium-helper/SKILL.md) | "My fish has white spots" + a photo | The whole hobby in one skill: freshwater, planted, reef, brackish and ponds. Sick fish and corals (water first), which animals live together, reef chemistry and dosing, equipment, aquascape designs with a sketch and shopping list, breeding, and DIY builds from stands to sumps. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/aquarium-helper.zip) |
 
 Every skill answers in your language, never logs into your accounts, and never sends or pays
 anything for you. They are not legal, financial or medical advice, and they say when you need a
 real person.
 
-## Why these nine
+## Why these
 
 Most AI use is now personal, not work: an OpenAI and Harvard study of 1.5 million ChatGPT
 conversations found over 70% are non-work, mostly practical guidance and writing. Surveys of what
