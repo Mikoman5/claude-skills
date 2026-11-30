@@ -1,0 +1,192 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mikoman5-skills",
+  "description": "Free Claude skills for everyday life, aquariums, construction, web design and Google marketing reviews.",
+  "owner": {
+    "name": "Mikoman5"
+  },
+  "plugins": [
+    {
+      "name": "scam-check",
+      "description": "Checks if a text, email, call, ad, listing or job offer is a scam and says what to do next, even if you already clicked, paid or shared a code. Use for \"is this a scam?\" or \"is this real?\"",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./scam-check"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "paperwork-helper",
+      "description": "Explains official letters and bills in plain words, deadline first, and writes the letter to push back (disputes, appeals, fines, complaints, flight compensation, demand letters).",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./paperwork-helper"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "subscription-checker",
+      "description": "Finds subscriptions and repeat charges in bank or card statements, flags price increases and double charges, totals the yearly cost, and helps cancel or negotiate each one.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./subscription-checker"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "conversation-practice",
+      "description": "Rehearse a hard conversation before you have it. Claude plays the other person (boss, landlord, family, client), then coaches you. Good in voice mode. Use for \"help me practise asking for a raise\".",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./conversation-practice"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "meal-planner",
+      "description": "Plans a week of meals from what's in your fridge (send a photo), your budget, time and diet, then makes the grocery list by store aisle. Use for \"what should we eat this week\" or \"plan my meals\".",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./meal-planner"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "purchase-advisor",
+      "description": "Helps choose a big purchase (car, appliance, mattress, TV, laptop, phone plan) by real total cost, spots fake reviews and upsells, and ends with a shortlist of three. Use for \"which should I buy?\"",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./purchase-advisor"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "job-search",
+      "description": "Helps you land a job. Tailors your CV and cover letter to a posting, preps you with a mock interview, and drafts follow-ups. Never invents experience. Use for \"help me apply\" or \"prep my interview\".",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./job-search"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "homework-helper",
+      "description": "For parents. Send a photo of your child's homework and get how the school teaches it now, in plain words, plus hints to guide your child without giving the answer. Use for \"how do I help with this?\"",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./homework-helper"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "moving-helper",
+      "description": "Plans a move. A checklist timed back from moving day, every place to give your new address, lease and deposit rules, and mover tips. Knows Quebec's July 1. Use for \"we're moving, what do I do?\"",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./moving-helper"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "aquarium-helper",
+      "description": "Aquarium help for every kind of tank, freshwater to reef, brackish and ponds, plus DIY builds. Sick fish, water, stocking, corals, plants, gear, food and aquascaping. Use for any aquarium question.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./aquarium-helper"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "construction-helper",
+      "description": "Construction help for trades and contractors in Canada and the US. Building, renovation, plumbing, electrical, codes, estimates, pricing, invoicing, job costing, photos and design.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./construction-helper"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "web-studio",
+      "description": "|",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "development",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./web-studio"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "google-growth-review",
+      "description": "A recurring Google growth review for a local service business — an expert Google Ads + Google Analytics 4 + Search Console + local SEO / map-pack analyst. Pulls live data (Google's Ads and Analytics MCP servers, a Search Console script, and optionally the business's own lead and booking numbers), compares it with the last saved run, checks whether last run's recommendations were done and whether they worked, and writes a prioritized plan to get the site on top of Google for its money searches in its service area. Use whenever the user asks how their Google ads are doing, wants a Google Ads / SEO / Analytics review, asks \"are the ads working\", \"why no leads from Google\", \"how do we rank\", \"what should we change in Google Ads\", or wants a weekly or monthly marketing check — even if they only name one of the products. Read-only, so it recommends and the user applies changes in Google's interfaces (or asks Claude to change the website code).",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "development",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./google-growth-review"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    }
+  ]
+}

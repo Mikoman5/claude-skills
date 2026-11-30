@@ -20,6 +20,28 @@ the Claude app on your phone, in English and French.
 
 Menus move. If these names have changed, search Claude's help centre for "use skills".
 
+**Claude can't install a skill from a link**: each person uploads the zip once, as above. To
+share one, send the zip link from the table and these three steps.
+
+### In Claude Code
+
+Every skill here is also a Claude Code plugin. Install one in a single line (Claude Code 2.1.275
+or later):
+
+```
+/plugin install construction-helper --marketplace Mikoman5/claude-skills
+```
+
+Or add the whole collection once, then install what you want from it:
+
+```
+/plugin marketplace add Mikoman5/claude-skills
+/plugin install aquarium-helper@mikoman5-skills
+```
+
+Swap in any skill name from the tables below. `/plugin marketplace update mikoman5-skills` pulls
+new versions.
+
 ## The skills
 
 | Skill | Try saying | What you get | |
@@ -82,7 +104,8 @@ Found an outdated rule or a wrong number? [Open an issue](https://github.com/Mik
 ## For builders
 
 Two more skills, from building and marketing a real SaaS product and the small-business websites
-around it. They're for [Claude Code](https://claude.com/claude-code): drop the folder into
+around it. They're for [Claude Code](https://claude.com/claude-code): install them as plugins
+(`/plugin install web-studio --marketplace Mikoman5/claude-skills`), or drop the folder into
 `~/.claude/skills/`.
 
 | Skill | What it does |
