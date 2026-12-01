@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "mikoman5-skills",
-  "description": "Free Claude skills for everyday life, aquariums, construction, cars, accounting, health, law, web design and Google marketing reviews.",
+  "description": "Free Claude skills for everyday life, aquariums, construction, cars, accounting, health, law, aviation, web design and Google marketing reviews.",
   "owner": {
     "name": "Mikoman5"
   },
@@ -213,6 +213,20 @@
       "strict": false,
       "skills": [
         "./legal-advisor"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "aviation-advisor",
+      "description": "Aviation help for pilots, mechanics, engineers, controllers, crews, drone flyers and passengers in Canada, the US, UK and EU. Licences, careers, training, maintenance, flying and rules.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./aviation-advisor"
       ],
       "homepage": "https://github.com/Mikoman5/claude-skills"
     },
