@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "mikoman5-skills",
-  "description": "Free Claude skills for everyday life, aquariums, construction, web design and Google marketing reviews.",
+  "description": "Free Claude skills for everyday life, aquariums, construction, cars, accounting, health, law, web design and Google marketing reviews.",
   "owner": {
     "name": "Mikoman5"
   },
@@ -157,6 +157,62 @@
       "strict": false,
       "skills": [
         "./construction-helper"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "car-mechanic",
+      "description": "Car help for drivers, DIYers, techs and shops in Canada, the US, UK and EU. Warning lights, codes, repairs, maintenance, EVs, buying used, tuning, coding, builds, laws and running a garage.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./car-mechanic"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "accountant",
+      "description": "Accountant and tax adviser for people and businesses in Canada, the US, UK and EU. Tax returns, planning, bookkeeping, statements, payroll, sales tax, retirement, estates, audits and forecasts.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./accountant"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "medical-advisor",
+      "description": "Health information for patients and caregivers in Canada, the US, UK and EU. Symptoms, conditions, medicines and interactions, lab results, imaging reports, treatments, prevention and care.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./medical-advisor"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "legal-advisor",
+      "description": "Legal information for people and businesses in Canada, the US, UK and EU. Rights, deadlines, housing, work, family, consumer, contracts, business, criminal, immigration, estates and courts.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./legal-advisor"
       ],
       "homepage": "https://github.com/Mikoman5/claude-skills"
     },

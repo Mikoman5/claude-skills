@@ -25,8 +25,10 @@ share one, send the zip link from the table and these three steps.
 
 ### In Claude Code
 
-Every skill here is also a Claude Code plugin. Install one in a single line (Claude Code 2.1.275
-or later):
+Every skill here is also a Claude Code plugin. Install one in a single line, in Claude Code's
+terminal on a computer (version 2.1.275 or later). `/plugin` doesn't run in Claude Code sessions
+started from the phone or the web: there, upload the zip to your Claude account as above, and
+skills enabled on your account load in those sessions too.
 
 ```
 /plugin install construction-helper --marketplace Mikoman5/claude-skills
@@ -57,6 +59,10 @@ new versions.
 | [**moving-helper**](moving-helper/SKILL.md) | "We're moving July 1, what do we do?" | A dated checklist, everyone who needs your new address, mover red flags, and lease rules. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/moving-helper.zip) |
 | [**aquarium-helper**](aquarium-helper/SKILL.md) | "My fish has white spots" + a photo | The whole hobby in one skill: freshwater, planted, reef, brackish and ponds. Sick fish and corals (water first), which animals live together, reef chemistry and dosing, equipment, aquascape designs with a sketch and shopping list, breeding, and DIY builds from stands to sumps. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/aquarium-helper.zip) |
 | [**construction-helper**](construction-helper/SKILL.md) | "Is this crack serious?" + a photo, or "Price this bathroom remodel" | For trades and contractors in Canada and the US: how-tos with the standards to hit, photos read for defects, remodel layouts, codes and permits, estimates and quotes, pricing and margins, invoicing and tax, job costing (a script reads your job spreadsheet), contracts, licensing and site safety. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/construction-helper.zip) |
+| [**car-mechanic**](car-mechanic/SKILL.md) | "My check engine light is on, code P0420" or a photo of a leak | For drivers, DIYers, techs and shops in Canada, the US, UK and EU: warning lights and codes, repairs with the specs to look up, maintenance, EVs and hybrids, buying used, inspections and warranties, tuning, coding, builds, engineering and running a garage. A script decodes any VIN. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/car-mechanic.zip) |
+| [**accountant**](accountant/SKILL.md) | "How much tax will I owe?" or a photo of a tax slip | For people and businesses in Canada, the US, UK and EU: tax estimates with the year's figures, RRSP/TFSA/401k/ISA choices, incorporating, sales tax and VAT, payroll, bookkeeping, statements, audits, estates and tax notices. A script does mortgages (Canadian compounding), NPV/IRR and break-even. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/accountant.zip) |
+| [**medical-advisor**](medical-advisor/SKILL.md) | "What do my blood test results mean?" | Health information for Canada, the US, UK and EU: emergencies first, symptoms and when to get care, conditions, medicines and safe OTC doses, lab and imaging reports, screening and vaccines, and the health system. A script converts lab units and computes eGFR. Not a doctor, and says so. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/medical-advisor.zip) |
+| [**legal-advisor**](legal-advisor/SKILL.md) | "Can my landlord do this?" | Legal information for Canada (Quebec civil law in depth), the US, UK and EU: deadlines first, rights, housing, work, family, consumer, contracts, business, criminal, immigration, estates, courts, and demand letters (mises en demeure). Says when you need a lawyer and where to find free help. | [zip](https://github.com/Mikoman5/claude-skills/raw/main/downloads/legal-advisor.zip) |
 
 Every skill answers in your language, never logs into your accounts, and never sends or pays
 anything for you. They are not legal, financial or medical advice, and they say when you need a
