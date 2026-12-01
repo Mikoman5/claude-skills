@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "mikoman5-skills",
-  "description": "Free Claude skills for everyday life, aquariums, construction, cars, accounting, health, law, aviation, web design and Google marketing reviews.",
+  "description": "Free Claude skills for everyday life, aquariums, construction, cars, accounting, health, law, aviation, software engineering, web design and Google marketing reviews.",
   "owner": {
     "name": "Mikoman5"
   },
@@ -227,6 +227,20 @@
       "strict": false,
       "skills": [
         "./aviation-advisor"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
+      "name": "software-engineer",
+      "description": "Staff-level software engineering in any language. Debugging, code review, testing, algorithms and maths, backend, frontend, databases, security, DevOps, architecture and AI engineering with LLMs.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "development",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./software-engineer"
       ],
       "homepage": "https://github.com/Mikoman5/claude-skills"
     },
