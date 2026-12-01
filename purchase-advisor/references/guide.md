@@ -68,7 +68,9 @@ they rely on a detail.
   For goods not on the list, the general legal warranty still applies (a reasonable length of time
   given the price and the product). Confirm on opc.gouv.qc.ca or educaloi.qc.ca before quoting.
 - The merchant must tell you about the legal warranty before offering an extended warranty, and you
-  can **cancel an extended warranty within 10 days** at no cost.
+  can **cancel an extended warranty within 10 days** at no cost. For extended warranties bought from
+  5 October 2026, that becomes **one year** if the merchant didn't give the required information (for
+  example, didn't show the legal warranty's duration near the price).
 - Source: Office de la protection du consommateur, opc.gouv.qc.ca.
 
 **Rest of Canada:** each province has its own consumer protection law; check the provincial
