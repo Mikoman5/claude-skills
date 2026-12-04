@@ -245,6 +245,20 @@
       "homepage": "https://github.com/Mikoman5/claude-skills"
     },
     {
+      "name": "chef",
+      "description": "Friendly kitchen guide who knows food inside out. Recipes with a visual step-by-step card, techniques, baking, food safety, nutrition, diets, allergies, substitutions and rescuing kitchen mistakes.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./chef"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
       "name": "web-studio",
       "description": "|",
       "author": {
