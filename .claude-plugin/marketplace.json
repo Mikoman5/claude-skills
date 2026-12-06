@@ -259,6 +259,20 @@
       "homepage": "https://github.com/Mikoman5/claude-skills"
     },
     {
+      "name": "financial-advisor",
+      "description": "Money adviser for Canada, the US and the UK/EU. Investing, stocks, trading, crypto, property, tax accounts, retirement, building wealth and growing a business, with honest maths and real odds.",
+      "author": {
+        "name": "Mikoman5"
+      },
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./financial-advisor"
+      ],
+      "homepage": "https://github.com/Mikoman5/claude-skills"
+    },
+    {
       "name": "web-studio",
       "description": "|",
       "author": {
